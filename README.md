@@ -226,7 +226,4 @@ This project is released under the **MIT License**.
 📧 [Your Email Here]
 🌐 [GitHub Profile](https://github.com/Dhruvan05)
 
----
 
-This is the **entire file**, cleanly formatted and complete — including everything from your “2. Frontend” section and beyond.
-Would you like me to add a **“Screenshots”** section template (for images or demo GIFs) at the bottom?
